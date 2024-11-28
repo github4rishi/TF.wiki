@@ -3,6 +3,15 @@ Welcome to the TF wiki!
 1. Terraform stores state of the infrastructure that is being created from the TF files.
 2. This state allows terraform to map real world resources to your existing configuration.
 
+3. Desired state and current state.
+
+   Desired state:
+   Terraform's primary function is to create, modify and destroy infrastructure resources to match the desired state described in the TF 
+   configuration. Whatever code we write in the .tf files is the desired state.
+
+   Current state:
+   Current state is the actual state of a resource that is currently deployed.
+
 
 
 
