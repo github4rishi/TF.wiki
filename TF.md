@@ -17,6 +17,15 @@ Welcome to the TF wiki!
    If there is a difference between the two states (that is desired and current state), then terraform plan presents a description of the changes 
    necessary to achieve the desired state.
 
+5. Explicitly setting Provider Version
+   During terraform init, if version argument is not specified, the most recent provider will be downloaded during initialization.
+   For production use, we should constrain the acceptable provider version via configuration, to ensure that new version with breaking changes will not 
+   be automatically installed.
+
+
+
+
+
 
 
 
