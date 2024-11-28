@@ -12,6 +12,16 @@ Welcome to the TF wiki!
    Current state:
    Current state is the actual state of a resource that is currently deployed.
 
+4. Important pointer:
+   Terraform tries to ensure that the deployed infrastructure is based on the desired state.
+   If there is a difference between the two states (that is desired and current state), then terraform plan presents a description of the changes 
+   necessary to achieve the desired state.
+
+
+
+
+  
+
 
 
 
